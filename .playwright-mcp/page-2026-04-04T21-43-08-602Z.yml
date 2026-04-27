@@ -1,0 +1,43 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - img [ref=e5]
+      - button "Menu" [ref=e21] [cursor=pointer]:
+        - img [ref=e22]
+    - generic [ref=e26]:
+      - generic [ref=e29]: Concentration pollen
+      - generic [ref=e31]:
+        - button "Maintenant" [ref=e32] [cursor=pointer]
+        - button "Aujourd'hui" [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - generic [ref=e36]:
+          - paragraph [ref=e37]: Réactions allergiques
+          - generic [ref=e38]: 4 Avr. 2026
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e42] [cursor=pointer]:
+              - generic [ref=e43]:
+                - img [ref=e45]
+                - generic [ref=e48]: Yeux
+              - generic [ref=e50]: Aucun
+            - generic [ref=e51] [cursor=pointer]:
+              - generic [ref=e52]:
+                - img [ref=e54]
+                - generic [ref=e57]: Nez
+              - generic [ref=e59]: Aucun
+          - generic [ref=e60] [cursor=pointer]:
+            - generic [ref=e61]:
+              - img [ref=e63]
+              - generic [ref=e67]: Asthme
+              - generic [ref=e68]:
+                - generic [ref=e69]: Inhalations
+                - generic [ref=e70]: "0"
+            - generic [ref=e72]: Aucun
+  - navigation [ref=e73]:
+    - button "Accueil" [ref=e74] [cursor=pointer]:
+      - img [ref=e76]
+      - text: Accueil
+    - button "Historique" [ref=e78] [cursor=pointer]:
+      - img [ref=e80]
+      - text: Historique
+  - generic [ref=e82]: ✓ Enregistré

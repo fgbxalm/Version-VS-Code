@@ -1,0 +1,109 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - img [ref=e5]:
+        - generic [ref=e6]: Symea
+      - button "Menu" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+    - generic [ref=e73]:
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]: Concentration pollen
+          - generic [ref=e77]: 16:43
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]: Arbres
+            - generic [ref=e81]:
+              - generic [ref=e82]: 20 gr/m³
+              - generic [ref=e83]: Faible
+          - generic [ref=e84]:
+            - generic [ref=e85]: Graminées
+            - generic [ref=e86]:
+              - generic [ref=e87]: 0 gr/m³
+              - generic [ref=e88]: Nul
+          - generic [ref=e89]:
+            - generic [ref=e90]: Herbacées
+            - generic [ref=e91]:
+              - generic [ref=e92]: 0 gr/m³
+              - generic [ref=e93]: Nul
+        - generic [ref=e95]:
+          - button "Maintenant" [ref=e96] [cursor=pointer]
+          - button "Aujourd'hui" [ref=e97] [cursor=pointer]
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - generic [ref=e101]: Arbres
+            - generic [ref=e102]:
+              - generic [ref=e103]: Aulne
+              - generic [ref=e104]:
+                - generic [ref=e105]: 0 gr/m³
+                - generic [ref=e106]: Nul
+            - generic [ref=e107]:
+              - generic [ref=e108]: Bouleau
+              - generic [ref=e109]:
+                - generic [ref=e110]: 20 gr/m³
+                - generic [ref=e111]: Faible
+            - generic [ref=e112]:
+              - generic [ref=e113]: Olivier
+              - generic [ref=e114]:
+                - generic [ref=e115]: 0 gr/m³
+                - generic [ref=e116]: Nul
+          - generic [ref=e117]:
+            - generic [ref=e118]: Graminées
+            - generic [ref=e119]:
+              - generic [ref=e120]: Graminées
+              - generic [ref=e121]:
+                - generic [ref=e122]: 0 gr/m³
+                - generic [ref=e123]: Nul
+          - generic [ref=e124]:
+            - generic [ref=e125]: Herbacées
+            - generic [ref=e126]:
+              - generic [ref=e127]: Armoise
+              - generic [ref=e128]:
+                - generic [ref=e129]: 0 gr/m³
+                - generic [ref=e130]: Nul
+            - generic [ref=e131]:
+              - generic [ref=e132]: Ambroisie
+              - generic [ref=e133]:
+                - generic [ref=e134]: 0 gr/m³
+                - generic [ref=e135]: Nul
+      - generic [ref=e136]:
+        - generic [ref=e138]:
+          - paragraph [ref=e139]: Réactions allergiques
+          - generic [ref=e140]: 1 Avr. 2026
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - generic [ref=e144] [cursor=pointer]:
+              - generic [ref=e145]:
+                - img [ref=e147]
+                - generic [ref=e150]: Yeux
+              - generic [ref=e151]:
+                - generic [ref=e152]: Aucun
+                - generic [ref=e153]: Modifier
+            - generic [ref=e154] [cursor=pointer]:
+              - generic [ref=e155]:
+                - img [ref=e157]
+                - generic [ref=e160]: Nez
+              - generic [ref=e161]:
+                - generic [ref=e162]: Aucun
+                - generic [ref=e163]: Modifier
+          - generic [ref=e164] [cursor=pointer]:
+            - generic [ref=e165]:
+              - img [ref=e167]
+              - generic [ref=e171]: Asthme
+            - generic [ref=e172]:
+              - generic [ref=e173]: Aucun
+              - generic [ref=e174]: Modifier
+            - generic [ref=e175]:
+              - generic [ref=e176]: Ventoline
+              - generic [ref=e177]:
+                - button "−" [ref=e178]
+                - generic [ref=e179]: "0"
+                - button "+" [ref=e180]
+  - navigation [ref=e181]:
+    - button "Accueil" [ref=e182] [cursor=pointer]:
+      - img [ref=e184]
+      - text: Accueil
+    - button "Historique" [ref=e186] [cursor=pointer]:
+      - img [ref=e188]
+      - text: Historique
+  - generic [ref=e190]: ✓ Enregistré
